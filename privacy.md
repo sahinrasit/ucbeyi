@@ -8,29 +8,37 @@ lang: en
 
 [Türkçe](../gizlilik/) · [Terms of Use](../terms/) · [Support](../destek/#english)
 
-**Effective date:** 24 November 2026<br>
+**Effective date:** 24 November 2026 (test version 0.0.1)<br>
+**Updated for version 0.1.0:** 29 November 2026 (passages marked "from version 0.1.0" take effect with that version)<br>
 **Publisher (data controller):** Sema Şahin for the App Store version; Raşit Şahin for the Google Play version, Türkiye<br>
 **Contact:** <semasahin3527@gmail.com>
 
 This policy explains what information the mobile game Uç Beyi: Osmanlı Strateji (titled Devlet-i Aliyye in the game; the "Game") keeps,
-where, and with whom it is shared. In short: the Game **has no accounts**, **runs no server of its own**, **contains no advertising** and
-**does not track you** (it uses no advertising ID). Your save stays on your device. What leaves your device: purchase information sent to the
+where, and with whom it is shared. In short: the Game **contains no advertising** and **does not track you** (it uses no advertising
+ID). In test versions before 0.1.0 (0.0.1) the Game **had no accounts**, **ran no server of its own** and your save stayed on your device. What leaves your device: purchase information sent to the
 payment providers (RevenueCat, Apple, Google) so that in-app purchases work; **anonymous gameplay data** to improve the Game (Google Firebase
 Analytics; you can turn it off in the Game); and, if you allowed notifications, a **notification token** so announcements can reach you
 (Google Firebase Cloud Messaging).
 
+**From version 0.1.0** the Game adds online features (leaderboards, friends, help between friends, cloud save): while connected it creates
+an **anonymous player account** without asking for your name, email or a password, shows your realm's name and ranking scores to other
+players and keeps the information these features need in Google Firebase; if you link your account with Apple, Game Center, Google or
+Google Play Games, a copy of your save goes to the cloud as well. You can delete the account and your cloud information in the Game.
+Details in § 4A.
+
 ## 1. Information kept on your device
 
 - **Game save.** Your realm, reigns, progress, settings, names you enter (such as your realm's name) and the in-game result of your
-  purchases (unlocked packs, outfits, the ledger of purchased akçe) are stored in your device's local storage. They are not sent to us or to
-  anyone else; we cannot see them.
+  purchases (unlocked packs, outfits, the ledger of purchased akçe) are stored in your device's local storage. Except for the online features described below, they are not sent to us or to anyone else; we cannot see them.
+  **From version 0.1.0** your realm's name appears on your player profile and in the leaderboards, and if you linked your account a copy
+  of your save also goes to the cloud save (§ 4A).
 - **Device backup.** On iPhone the save may be included in your iCloud device backup if enabled; on Android it may be included in Google's
   automatic app backup if enabled. These backups are Apple's and Google's own services under their terms; the Game sends them nothing.
 - **Save backup code.** The "Backup" section of the Bey's Ledger turns your save into a text code. The code leaves your device only if
   **you** share it; the Game never sends it anywhere. The code contains your whole save (including names you entered): keep it somewhere safe.
 - **Local purchase counters.** Counters such as how often the Treasury was opened stay on your device and are never sent anywhere.
 
-If you delete the app, the save on your device is deleted too (it cannot be recovered without a backup or code).
+If you delete the app, the save on your device is deleted too (it cannot be recovered without a backup, a code or, from version 0.1.0, the cloud save of a linked account).
 
 ## 2. Notifications
 
@@ -40,6 +48,9 @@ Cloud Messaging** (Google LLC / Google Ireland Ltd.) gives your device a random 
 topics: announcements for everyone (`hepsi`) and your realm's age (e.g. `cag_koy`). Announcements are sent to these topics; no personal
 message, name or save data is sent or used. You can turn them off at any time in your device Settings or with the "All notifications" switch
 in Künye → Notifications; when the switch is off the Game leaves every topic.
+
+**From version 0.1.0:** friend requests and help are not sent to you as push notifications; when the Game opens it checks what is waiting
+for you in the cloud and, if needed, schedules a local notification.
 
 ## 3. In-app purchases and RevenueCat
 
@@ -79,17 +90,75 @@ Firebase collection is disabled on your device (the setting survives restarts). 
 
 Google's practices: [Firebase privacy and security](https://firebase.google.com/support/privacy).
 
+## 4A. Online features, player account and cloud save (from version 0.1.0)
+
+This section takes effect **from version 0.1.0**. Test versions before 0.1.0 (0.0.1) had no online features and collected none of the information in this section.
+
+Version 0.1.0 adds leaderboards, friends, help between friends and cloud save. For these the Game uses **Google Firebase Authentication** and
+**Cloud Firestore** (Google LLC / Google Ireland Ltd.; processor). This information is processed only to run the online features and to
+prevent cheating and abuse; it is not used for advertising or tracking.
+
+**Player account.** On its first launch with a network connection the Game creates an **anonymous account** in Firebase Authentication
+without asking for your name, email or a password; the account is known only by a random **user ID**. There is no email/password or
+phone-number sign-in.
+
+**"Beyliğini koru" (Protect your realm, optional).** You can link your account to **Sign in with Apple** or **Game Center** on iPhone, or to
+**Google Sign-In** or **Google Play Games** on Android. If you do, Firebase Authentication keeps the account information that service passes
+on: your user identifier with that service and, if the service provides it, your **email address** (if you chose to hide your email with
+Apple, Apple's private relay address); some services may also pass on the display name and profile-picture address of that account. This
+is kept only so that you can sign in to your account again and is never shown to other players; in the Game you always appear under your
+realm's name. The sign-in services process it under their own privacy policies.
+
+**Kept in the cloud (Cloud Firestore):**
+
+- **Player profile (visible to all players):** display name (your realm's name, passed through a profanity filter), country code (taken
+  from your device's language and region setting; you can hide it in the Game), your realm's age, your number of conquests and your friend
+  code.
+- **Leaderboards (visible to all players):** weekly and all-time rankings for conquests, the weekly Akdeniz İmtihanı event points, the total
+  of your mini-game records and your Mübareze tier; each row shows your display name, country code and age.
+- **Friends:** your friend list, incoming friend requests and the players you blocked (only you see them). Friends are added with an
+  8-character friend code or an invite link; the Game does not access your contacts.
+- **Help:** what you asked help for (which building or training), when it ends and which friends helped (seen by you and your friends).
+- **Daily counters:** how many help requests you made and gave that day (to limit abuse; only you see them).
+- **Reports:** if you report a player's name: the user IDs of the reporter and of the reported player, the reason and the reported name as
+  it was at that moment. Kept only for moderation; never shown to players.
+- **Cloud save (linked accounts only):** a compressed copy of your game save (all your progress, including names you entered), a short
+  summary (realm name, age, akçe, number of cities), when it was saved and the random ID of the installation that saved it; up to 3 realm
+  slots, daily snapshots of the last 30 days ("Zaman Defteri") and up to 5 named backups ("Mühür"). The cloud save lets you continue where
+  you left off on a new device. Purchases are still restored through RevenueCat and the store, not from the cloud save (§ 3).
+
+Apart from the profile and leaderboard rows, this information (friend list, requests, blocks, counters, cloud save) is visible only to you;
+because it is stored in our Firebase project we can also access it as the project's administrator, and we use it only for the purposes in
+this policy.
+
+**Your display name is public.** Your realm's name is shown to all players in the leaderboards and on your player profile. Do not use your
+real name or anything that identifies you as your realm's name.
+
+**No chat.** The Game has no chat and no messages between players; the only free text is your realm's name and your backup (Mühür) names
+(backup names are visible only to you). You can report an inappropriate name and block a player.
+
+**Deleting your account and cloud data.** Künye → Uç Beyleri Meclisi → Hesap → **Hesabı sil** (Delete account) immediately deletes your information in
+Firestore (profile and leaderboard rows, friendships, requests, blocks, help, counters, cloud save, daily snapshots, backups and the reports
+you filed) and your Firebase Authentication account; if you linked Sign in with Apple, the Apple sign-in authorization is revoked as well.
+The Game then continues with a new anonymous account; the save on your device stays (§ 1). Copies that may remain in Google's backups are
+deleted within Google's retention periods. Uninstalling the app does not delete your cloud account: use "Hesabı sil" first or write to
+<semasahin3527@gmail.com> (§ 8).
+
 ## 5. What we do not collect
 
-The Game does **not** collect or use: account or login details, name, email, phone, precise location, contacts, photos, microphone, camera,
-advertising ID; advertising tools; crash-reporting services; there is no tracking (as defined by Apple). The Game has no chat and no
-user-generated content sharing.
+The Game never asks for your name and does **not** collect or use: phone, precise location, contacts, photos, microphone, camera,
+advertising ID; advertising tools; crash-reporting services; there is no tracking (as defined by Apple). The Game has no chat. In test versions before 0.1.0 (0.0.1) it also collected no account or login details and no email, and there was no user-generated content sharing; **from version 0.1.0** the exceptions are described in § 4A (an anonymous player account, optional sign-in and the email address the sign-in service may
+pass on, and your realm's name shown to other players).
 
 ## 6. International transfer
 
 Purchase information is processed on RevenueCat's systems in the United States; gameplay data and the notification token on Google's systems
 (USA and EU). This information is processed only for the purposes described above, by the service providers named in this policy
-(RevenueCat, Google), some of which are located outside Türkiye.
+(RevenueCat, Google; from version 0.1.0 also Apple for Sign in with Apple and Game Center), some of which are located outside Türkiye.
+
+**From version 0.1.0** the online features' information is also processed on Google's Firebase systems: Cloud Firestore data is stored
+in the European Union (Frankfurt, Germany); Firebase Authentication account data may also be processed on Google's systems in the United States. If you sign in with
+Apple or Google, sign-in passes through those companies' systems.
 
 ## 7. Retention
 
@@ -97,14 +166,22 @@ The save on your device remains until you delete it or uninstall the app. Purcha
 and the stores' legal and accounting obligations require. Event data in Google Analytics is deleted after 2 months. The notification token
 stops working when the app is uninstalled.
 
+**From version 0.1.0:** cloud information is kept while your account exists and is deleted immediately with "Hesabı sil". Anonymous
+accounts that were never linked and have been inactive for 12 months may be deleted together with their information. Zaman Defteri
+keeps daily snapshots of the last 30 days; the Game deletes older ones. Reports are kept for up to 90 days after they have been handled.
+Copies that may remain in Google's backups are deleted within Google's retention periods.
+
 ## 8. Your rights
 
 Turkish Law No. 6698 (Art. 11) and the law of your country (for example the GDPR in the EU) give you rights such as access, correction,
 deletion and objection. Your on-device save is only yours: you can delete it in the game or by uninstalling the app. For the purchase record
 at RevenueCat, write to <semasahin3527@gmail.com> with your "Support ID" and we will forward your request to RevenueCat. Gameplay data is
 anonymous, so we cannot find you in it; you can stop collection with the "Share gameplay data" switch and invalidate the app-instance ID by
-uninstalling. The store's own record of your purchases is held in your Apple or Google account. You may also complain to the competent
-data-protection authority.
+uninstalling. The store's own record of your purchases is held in your Apple or Google account. You may also complain to the competent data-protection authority.
+
+**From version 0.1.0:** you can delete your account and all your cloud information in the Game with Künye → Uç Beyleri Meclisi → Hesap → "Hesabı sil"
+(§ 4A). If you cannot reach the app, write to <semasahin3527@gmail.com> with your friend code and we will delete your account and its
+information.
 
 ## 9. Children
 
@@ -112,10 +189,13 @@ The Game is designed for ages 13 and up and is not offered in a children's categ
 controls (Apple "Ask to Buy", Google Play parental approval). If you believe a child under 13 has given us information, write to
 <semasahin3527@gmail.com>.
 
+**From version 0.1.0** your realm's name is visible to all players in the leaderboards: do not use your real name or anything that
+identifies you as your realm's name. The Game has no chat.
+
 ## 10. Changes
 
 If this policy changes, the new version is published at the same address with a new effective date. If the kind of information collected
-changes (for example a new service is added), we will also say so in that update's store release notes.
+changes (for example a new service is added), we will also say so in that update's store release notes. Changes that come with version 0.1.0 are marked "from version 0.1.0" in this text.
 
 ## 11. Contact
 

@@ -8,6 +8,7 @@ permalink: /sartlar/
 [English version](../terms/) · [Gizlilik Politikası](../gizlilik/) · [Destek](../destek/)
 
 **Yürürlük tarihi:** 24 Kasım 2026<br>
+**0.1.0 sürümü için güncellendi:** 29 Kasım 2026 (§ 2: çevrimiçi özellikler ve davranış)<br>
 **Yayıncı:** App Store sürümü için Sema Şahin; Google Play sürümü için Raşit Şahin, Türkiye · **İletişim:** <semasahin3527@gmail.com>
 
 Uç Beyi: Osmanlı Strateji (oyun içindeki adıyla Devlet-i Aliyye; "Oyun") mobil oyununu indirerek ya da kullanarak bu şartları kabul etmiş
@@ -24,9 +25,19 @@ yayıncının ya da lisans verenlerinin mülküdür.
 
 ## 2. Oyun ve hesap
 
-Oyun tek oyunculudur; hesap açtırmaz, kendi sunucusu yoktur. Oyun kaydın **yalnızca cihazında** durur. Uygulamayı silersen, cihazını
-değiştirirsen ya da cihazın bozulursa kaydın kaybolabilir; buna karşı cihaz yedeğini ve Oyun'daki "Kayıt yedeği" kodunu kullanabilirsin.
+Oyun tek oyunculudur ve kayıt olmanı istemez. Oyun kaydın cihazında durur. Uygulamayı silersen, cihazını değiştirirsen ya da cihazın
+bozulursa kaydın kaybolabilir; buna karşı cihaz yedeğini, Oyun'daki "Kayıt yedeği" kodunu ya da (bağlı hesapta) bulut kaydını kullanabilirsin.
 Yayıncı cihazındaki kaydı göremez, geri getiremez.
+
+**Çevrimiçi özellikler (0.1.0 sürümüyle).** Liderlik tabloları, dostlar, yardımlaşma ve bulut kaydı için Oyun ağa bağlıyken senden ad,
+e-posta ya da şifre istemeden adsız bir oyuncu hesabı açar; bu hesabı isteğe bağlı olarak Apple, Game Center, Google ya da Google Play
+Games ile bağlayabilirsin. Hangi bilgilerin tutulduğu [Gizlilik Politikası § 4A](../gizlilik/)'da yazılıdır. Hesabını ve buluttaki
+bilgilerini istediğin an oyunun içinden (Künye → Uç Beyleri Meclisi → Hesap → "Hesabı sil") silebilirsin. Çevrimiçi özellikler
+oyunun tamamını oynamak için gerekmez; yayıncı onları değiştirebilir ya da sona erdirebilir.
+
+**Davranış.** Beylik adın öbür oyunculara görünür: küfürlü, nefret içeren, taciz eden, yasa dışı ya da başkasının kimliğine bürünen ad
+kullanma; hileyle sıralamaya girme. Uygunsuz bir adı oyunun içinden bildirebilir, oyuncuyu engelleyebilirsin. Yayıncı bu şartlara aykırı
+bir adı değiştirebilir ya da kaldırabilir, sıralama kaydını silebilir ve hesabı çevrimiçi özelliklerden çıkarabilir.
 
 Oyun tarihî olaylardan esinlenmiş bir kurgudur; tarihî bilgiler "kaynaklara göre" ya da "rivayete göre" diye işaretlenir ve tarih kitabı yerine
 geçmez.

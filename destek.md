@@ -9,8 +9,8 @@ description: "Uç Beyi: Osmanlı Strateji destek sayfası: sık sorulanlar ve il
 [Gizlilik Politikası](../gizlilik/) · [Kullanım Şartları](../sartlar/) · [English](#english)
 
 **Uç Beyi: Osmanlı Strateji** (oyun içindeki adıyla **Devlet-i Aliyye**), iPhone ve Android için tek oyunculu bir strateji oyunudur:
-küçük bir uç beyliği kurar, köyünü kasabaya, kasabanı şehre, beyliğini bir cihan devletine büyütürsün. Oyun hesap açtırmaz, reklam
-içermez; kaydın yalnızca cihazında durur. Ücretsiz indirilir ve hiç satın alma yapmadan bitirilebilir.
+küçük bir uç beyliği kurar, köyünü kasabaya, kasabanı şehre, beyliğini bir cihan devletine büyütürsün. Kayıt olmanı istemez, reklam
+içermez; kaydın cihazında durur (liderlik tabloları, dostlar ve isteğe bağlı bulut kaydı ağa bağlıyken çalışır). Ücretsiz indirilir ve hiç satın alma yapmadan bitirilebilir.
 
 **Bize yaz:** <semasahin3527@gmail.com> — satın almayla ilgili bir sorunda "Destek kimliğini" de ekle.
 
@@ -48,8 +48,15 @@ geçmişi.
 
 ### Kaydımı nasıl korurum?
 
-Kayıt yalnızca cihazındadır. Bey'in Defteri'ndeki **"Yedek"** bölümü kaydını bir metin koduna çevirir; o kodu güvendiğin bir yerde sakla.
-Cihazının iCloud ya da Google yedeği de kaydı taşıyabilir.
+Kayıt cihazındadır. Bey'in Defteri'ndeki **"Yedek"** bölümü kaydını bir metin koduna çevirir; o kodu güvendiğin bir yerde sakla.
+Cihazının iCloud ya da Google yedeği de kaydı taşıyabilir. Künye → Uç Beyleri Meclisi → Hesap → **"Beyliğini koru"** ile hesabını Apple,
+Game Center, Google ya da Google Play Games'e bağlarsan kaydının bir kopyası bulut kaydına da gider ve yeni cihazda kaldığın yerden sürersin.
+
+<h3 id="hesap-silme">Hesabımı ve verilerimi nasıl silerim?</h3>
+
+Oyunda: Künye → Uç Beyleri Meclisi → Hesap → **"Hesabı sil"**. Oyuncu hesabın, profilin, sıralama satırların, dostlukların, bulut kaydın
+ve buluttaki öbür bilgilerin hemen silinir; cihazındaki kayıt yerinde kalır. Uygulamaya erişemiyorsan <semasahin3527@gmail.com> adresine
+konu satırına "Hesap silme" yazarak ve **dost kodunla** yaz; hesabını ve bilgilerini sileriz. Ayrıntı: [Gizlilik Politikası § 4A](../gizlilik/).
 
 ### Oyun verisi paylaşımını nasıl kapatırım?
 
@@ -67,7 +74,8 @@ Yayıncı: App Store sürümü için Sema Şahin; Google Play sürümü için Ra
 <h2 id="english">English</h2>
 
 **Uç Beyi: Osmanlı Strateji** (titled **Devlet-i Aliyye** in the game) is a single-player strategy game for iPhone and Android: found a
-small frontier realm and grow it into an empire. No accounts, no ads; your save stays on your device. Free to download and can be finished
+small frontier realm and grow it into an empire. No sign-up, no ads; your save stays on your device (leaderboards, friends and the optional cloud save work while
+connected). Free to download and can be finished
 without any purchase.
 
 **Contact:** <semasahin3527@gmail.com> — for purchase problems, include your "Support ID".
@@ -82,6 +90,10 @@ without any purchase.
   cancelled at least 24 hours before the end of the period; deleting the app does not cancel it.
 - **Refunds:** handled by Apple (reportaproblem.apple.com) or Google Play (order history).
 - **Turn off gameplay data:** Künye → Notifications → "Oyun verisi paylaş" (Share gameplay data).
+- <span id="account-deletion"></span>**Delete your account and data:** in the game, Künye → Uç Beyleri Meclisi → Hesap → "Hesabı sil" (Delete account)
+  deletes your player account, profile, ranking entries, friendships, cloud save and other cloud information immediately; the save on your
+  device stays. If you cannot reach the app, email <semasahin3527@gmail.com> with the subject "Account deletion" and your **friend code**, and
+  we will delete your account and its information. Details: [Privacy Policy § 4A](../privacy/).
 
 Documents: [Privacy Policy](../privacy/) · [Terms of Use](../terms/)
 

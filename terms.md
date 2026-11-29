@@ -9,6 +9,7 @@ lang: en
 [Türkçe](../sartlar/) · [Privacy Policy](../privacy/) · [Support](../destek/#english)
 
 **Effective date:** 24 November 2026<br>
+**Updated for version 0.1.0:** 29 November 2026 (§ 2: online features and conduct)<br>
 **Publisher:** Sema Şahin for the App Store version; Raşit Şahin for the Google Play version, Türkiye · **Contact:** <semasahin3527@gmail.com>
 
 By downloading or using the mobile game Uç Beyi: Osmanlı Strateji (titled Devlet-i Aliyye in the game; the "Game") you accept these terms. If
@@ -23,9 +24,19 @@ others. All content of the Game (text, images, music, code) belongs to the publi
 
 ## 2. The game and your data
 
-The Game is single-player; it has no accounts and no server of its own. Your save is stored **only on your device**. If you delete the app,
-change or lose your device, your save may be lost; use your device backup and the in-game "Save backup" code to protect it. The publisher
-cannot see or restore the save on your device.
+The Game is single-player and does not ask you to sign up. Your save is stored on your device. If you delete the app, change or lose your
+device, your save may be lost; use your device backup, the in-game "Save backup" code or (with a linked account) the cloud save to protect it.
+The publisher cannot see or restore the save on your device.
+
+**Online features (from version 0.1.0).** For leaderboards, friends, help between friends and cloud save, the Game creates an anonymous
+player account while connected, without asking for your name, email or a password; you may optionally link it with Apple, Game Center,
+Google or Google Play Games. What is stored is described in [Privacy Policy § 4A](../privacy/). You can delete your account and your cloud
+information at any time in the Game (Künye → Uç Beyleri Meclisi → Hesap → "Hesabı sil"). The online features are not needed to play the
+whole Game; the publisher may change or discontinue them.
+
+**Conduct.** Your realm's name is visible to other players: do not use a name that is profane, hateful, harassing, unlawful or impersonates
+someone else, and do not cheat your way into the rankings. You can report an inappropriate name and block a player in the Game. The publisher
+may change or remove a name that breaks these terms, delete its ranking entries and exclude the account from the online features.
 
 The Game is fiction inspired by historical events; historical statements are marked "according to sources" or "according to tradition" and
 are not a substitute for a history book.
