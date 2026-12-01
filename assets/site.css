@@ -143,6 +143,8 @@ p { margin: 0 0 1em; }
 .store { display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px 9px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(21, 12, 7, 0.7); color: var(--parch); }
 .store svg { width: 22px; height: 22px; color: var(--gold-light); flex: none; }
 .store span { display: grid; text-align: left; line-height: 1.1; font-size: 1.05rem; font-weight: 700; }
+a.store { text-decoration: none; transition: border-color 0.2s ease, transform 0.15s ease; }
+a.store:hover, a.store:focus-visible { border-color: var(--gold); transform: translateY(-1px); }
 .store small { font-weight: 400; font-size: 0.72rem; color: var(--faint); letter-spacing: 0.06em; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 22px; border-radius: 12px; font: 700 1.02rem/1 var(--body); text-decoration: none; transition: transform 0.15s ease, box-shadow 0.2s ease; }
@@ -365,7 +367,7 @@ p { margin: 0 0 1em; }
 /* Parşömende açık renkli yardımcı yazılar koyulaşır */
 .parch .built, .parch .scroll-hint { color: var(--text-soft); }
 
-/* Mağaza düğmeleri: "Yakında" üstte, iki düğme yan yana */
+/* Mağaza düğmeleri: "Şimdi indir" üstte, iki düğme yan yana */
 .stores { flex-direction: column; }
 .stores .pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 @media (min-width: 700px) { .stores { flex-direction: row; } }
