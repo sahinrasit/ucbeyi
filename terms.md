@@ -70,13 +70,14 @@ under applicable consumer law.
 ## 4. Hanedan Beratı subscription (auto-renewing)
 
 - **Name and content:** "Hanedan Beratı". While subscribed: each day 8% of your current era's daily akçe income (days you miss accrue up to
-  7), the paid track of the current Decree Ledger, a 15-minute (instead of 5-minute) free speed-up window, and the Parade Outfit (from the
-  Town era, appearance only). The subscription sells no power and never locks free content or packs you bought.
+  7), the paid track of the current Decree Ledger, finishing the last 15 minutes of a construction or training job at no
+  cost, and the Parade Outfit (from the Town era, appearance only). The subscription gives no troops or gear and never locks free content or packs you bought.
 - **Length and price:** monthly (1 month). The price is shown in your local currency on the Treasury's Berat tab and in the store's
   confirmation sheet before you buy (in Türkiye ₺149.99 / month). There is no free trial or introductory price.
 - **Payment:** charged to your Apple ID (App Store) or Google account (Google Play) when you confirm the purchase.
-- **Automatic renewal:** the subscription renews automatically for the same length and price unless cancelled **at least 24 hours before**
-  the end of the current period; your account is charged for renewal within 24 hours before the end of the current period. If the price
+- **Automatic renewal:** unless cancelled, the subscription renews automatically at the end of the period for the same length and price. On
+  the App Store you must cancel **at least 24 hours before** the end of the current period, and your account is charged for renewal within
+  those 24 hours. On Google Play you can cancel at any time before the renewal date. If the price
   changes, the store informs you in advance and asks for your consent where required.
 - **Manage and cancel:** you can manage or cancel at any time. On iPhone: Settings → your name → Subscriptions; on Google Play: Play Store →
   Payments & subscriptions → Subscriptions. The Treasury's "Manage subscriptions" button opens the same page. Deleting the app does not cancel

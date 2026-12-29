@@ -69,13 +69,14 @@ sipariş geçmişi). Yayıncı ödemeyi almadığı için iadeyi kendisi yapamaz
 ## 4. Hanedan Beratı aboneliği (otomatik yenilenir)
 
 - **Ad ve içerik:** "Hanedan Beratı". Abonelik sürdükçe: her gün bulunduğun çağın günlük akçe gelirinin %8'i (girmediğin günler 7 güne dek
-  birikir), Ferman Defteri'nin o anki defterinde Hâs yolu, 5 yerine 15 dakikalık bedelsiz hızlandırma ve Alay Kılığı (Kasaba çağından
-  itibaren, yalnızca görünüş). Abonelik güç satmaz; bedelsiz içeriği ya da satın aldığın paketleri kapatmaz.
+  birikir), Ferman Defteri'nin o anki defterinde Hâs yolu, süren inşaatın ve talimin son 15 dakikasını bedelsiz bitirme hakkı ve Alay Kılığı
+  (Kasaba çağından itibaren, yalnızca görünüş). Abonelik asker ya da kuşam vermez; bedelsiz içeriği ya da satın aldığın paketleri kapatmaz.
 - **Süre ve fiyat:** aylık (1 ay). Fiyat, satın almadan önce Hazine'nin Berat sekmesinde ve mağazanın onay penceresinde yerel para biriminle
   gösterilir (Türkiye'de ₺149,99 / ay). Deneme süresi ya da tanıtım fiyatı yoktur.
 - **Ödeme:** satın almayı onayladığında Apple Kimliği (App Store) ya da Google hesabından (Google Play) alınır.
-- **Kendiliğinden yenilenme:** abonelik, dönemin bitiminden **en az 24 saat önce** iptal edilmezse aynı süre ve aynı fiyatla kendiliğinden
-  yenilenir; yenileme ücreti dönemin bitiminden önceki 24 saat içinde hesabından alınır. Fiyat değişirse mağaza seni önceden bilgilendirir ve
+- **Kendiliğinden yenilenme:** abonelik, iptal edilmezse dönemin sonunda aynı süre ve aynı fiyatla kendiliğinden yenilenir. App Store'da
+  iptalin, dönemin bitiminden **en az 24 saat önce** yapılması gerekir; yenileme ücreti son 24 saat içinde hesabından alınır. Google Play'de
+  yenilenme gününden önce istediğin an iptal edebilirsin. Fiyat değişirse mağaza seni önceden bilgilendirir ve
   gerektiğinde onayını ister.
 - **İptal ve yönetim:** aboneliğini istediğin an yönetebilir ve iptal edebilirsin. iPhone'da: Ayarlar → adın → Abonelikler; Google
   Play'de: Play Store → Ödemeler ve abonelikler → Abonelikler. Hazine'deki "Abonelikleri yönet" düğmesi de aynı sayfayı açar. Uygulamayı

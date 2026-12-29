@@ -38,7 +38,8 @@ bulabiliriz; adını ya da e-postanı bilmemize gerek yoktur.
 - **Android:** Play Store → Ödemeler ve abonelikler → Abonelikler.
 - Oyunda: Hazine → Berat sekmesi → **"Abonelikleri yönet"** aynı sayfayı açar.
 
-Abonelik, dönemin bitiminden en az 24 saat önce iptal edilmezse kendiliğinden yenilenir. İptal o dönemin sonunda geçerli olur.
+Abonelik, iptal edilmezse dönemin sonunda kendiliğinden yenilenir. App Store'da iptalin dönemin bitiminden en az 24 saat önce yapılması
+gerekir; Google Play'de yenilenme gününden önce istediğin an iptal edebilirsin. İptal o dönemin sonunda geçerli olur.
 Uygulamayı silmek aboneliği iptal etmez. Ayrıntı: [Kullanım Şartları § 4](../sartlar/).
 
 ### İade istiyorum.
@@ -87,7 +88,8 @@ without any purchase.
 - **Support ID:** shown at the bottom of the Treasury screen (the last eight characters of the anonymous purchase ID).
 - **Cancel the subscription:** iPhone: Settings → your name → Subscriptions; Android: Play Store → Payments & subscriptions →
   Subscriptions; or in the game: Treasury → Berat tab → "Abonelikleri yönet" (Manage subscriptions). It renews automatically unless
-  cancelled at least 24 hours before the end of the period; deleting the app does not cancel it.
+  cancelled. On the App Store, cancel at least 24 hours before the end of the period; on Google Play you can cancel at any time before the
+  renewal date. Deleting the app does not cancel it.
 - **Refunds:** handled by Apple (reportaproblem.apple.com) or Google Play (order history).
 - **Turn off gameplay data:** Künye → Notifications → "Oyun verisi paylaş" (Share gameplay data).
 - <span id="account-deletion"></span>**Delete your account and data:** in the game, Künye → Uç Beyleri Meclisi → Hesap → "Hesabı sil" (Delete account)
